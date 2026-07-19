@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" type="text/css" href="style.css"/>
+    <link href="https://fonts.googleapis.com/css?family=Poppins:400,700" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Quicksand" rel="stylesheet">
+    <link rel = "icon" type = "img/ico" href = "images/tabIcon.jpg"/>
+    <title>Customized Workout</title>
+  </head>
+  <body class="formBody">
+    <nav>
+      <h1 class="mainTitle">Build Your Custom Workout</h1>
+      <a href = "https://www.facebook.com/"><img  class = "socialIcon" src = "images/facebook.png"/></a>
+      <a href = "https://www.pinterest.com/"><img  class = "socialIcon" src = "images/IMG_0050.PNG"/></a>
+      <a href = "https://www.instagram.com"><img  class = "socialIcon" src = "images/instagramV2.png"/></a>
+      <a href = "https://twitter.com/twitter?lang=en"><img  class = "socialIcon" src = "images/twitter.png"/></a>
+      <a class = "opacityFix" href = "index.html"><p class = "homeBtn">Home</p></a>
+    </nav>
+    <div class="formBox">
+      <div class="formTitle">
+        <hr/>
+        <h2 class="formHeader">Create Your Custom Workout</h2>
+        <hr/>
+      </div>
+      <div class="formInfo">
+        <form id="customizedForm" action="customized.html" method="post">
+          <p>Workout Length:
+            <br>
+            <input type="radio" name="length" value="10min" required>10 min
+            <input type="radio" name="length" value="20min" required>20 min
+            <input type="radio" name="length" value="30min" required>30 min
+            <input type="radio" name="length" value="40min" required>40 min
+          </p>
+
+          <p>Equipment:
+            <br>
+            <input type="radio" name="equipment" value="true" required>Yes
+            <input type="radio" name="equipment" value="false" required>No
+          </p>
+
+          <fieldset>
+            <legend>Warmup (Select 1-2 exercises)</legend>
+            <div id="warmupOptions"></div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Main Session (Select 2-4 exercises)</legend>
+            <div id="mainSessionOptions"></div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Cool Down (Select 1-2 exercises)</legend>
+            <div id="coolDownOptions"></div>
+          </fieldset>
+
+          <button type="submit" id="generateCustom">Generate My Workout</button>
+          <a href="index.html"><button type="button">Back</button></a>
+        </form>
+      </div>
+    </div>
+    <footer>
+      <hr/>
+      <p>Location</p>
+    </footer>
+  </body>
+  <script src="app.js"></script>
+  <script src="customized.js"></script>
+</html>
